@@ -60,7 +60,7 @@ The server is allowlisted. Send your Minecraft Java username to the server owner
 2. **Sign in.** Open Prism Launcher, accept the setup defaults, and sign in with the Microsoft account that owns Minecraft: **Accounts** (top right) -> **Manage Accounts** -> **Add Microsoft**.
 3. **Import the pack.** Click **Add Instance** -> **Import**, paste this link, and click **OK**:
    ```text
-   https://emmaponders.com/hearth-and-gears/hearth-and-gears.zip
+   https://emmapowers.github.io/hearth-and-gears/hearth-and-gears.zip
    ```
 4. **Launch.** Select **Hearth & Gears** and click **Launch**. The first launch downloads Java and the pack files automatically and takes a few minutes. After that, the pack updates itself every time you press **Launch**.
 
