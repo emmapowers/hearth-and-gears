@@ -1,0 +1,13 @@
+name = "Supplementaries"
+filename = "supplementaries-26.1.2-4.2.0-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/fVe6A9r2/supplementaries-26.1.2-4.2.0-fabric.jar"
+hash-format = "sha512"
+hash = "ce8c695dace49842b100ce14265aa6bb53613087efdfd1b65ce69569d48d9e42943a1451daaf34625e9cbecca2d8f22409bd96eb88cc13567173c20a3ace2888"
+
+[update]
+[update.modrinth]
+mod-id = "fFEIiSDQ"
+version = "fVe6A9r2"

@@ -1,0 +1,35 @@
+name: Publish pack
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      # The site holds the packwiz files that launchers and the server sync from,
+      # and the Prism instance that players import.
+      - name: Build the site
+        run: |
+          mkdir site
+          cp -r pack.toml index.toml mods resourcepacks config site/
+          (cd instance && zip -r ../site/hearth-and-gears.zip .)
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

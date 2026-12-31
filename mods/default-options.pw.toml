@@ -1,0 +1,13 @@
+name = "Default Options"
+filename = "defaultoptions-fabric-26.1.2-26.1.2.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/WEg59z5b/versions/nXJ1NvhQ/defaultoptions-fabric-26.1.2-26.1.2.2.jar"
+hash-format = "sha512"
+hash = "abe39419d40c2bc337bb837acaeb4ec7466271bc5847135ae82553992808497fd5db95e839ea2f9fa1ef48f9fcf425a34e0fc701d266c1731bdca550032088a8"
+
+[update]
+[update.modrinth]
+mod-id = "WEg59z5b"
+version = "nXJ1NvhQ"

@@ -1,0 +1,4 @@
+resourcePacks:["vanilla","fabric","file/Better-Leaves-9.6.zip","file/FreshAnimations_v1.11.3_26.1+.zip"]
+renderDistance:12
+simulationDistance:8
+guiScale:0

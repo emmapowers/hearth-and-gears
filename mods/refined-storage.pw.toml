@@ -1,0 +1,13 @@
+name = "Refined Storage"
+filename = "refinedstorage-fabric-3.6.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KDvYkUg3/versions/FF6kYA3b/refinedstorage-fabric-3.6.2.jar"
+hash-format = "sha512"
+hash = "1bdc616d43e813994b6ff53cb7841f1e888312b710396df0a6d118dd8696983ab8f930c85f94d63c17a19dbe6655243a9e076424b4272be1fd2b6459bb767691"
+
+[update]
+[update.modrinth]
+mod-id = "KDvYkUg3"
+version = "FF6kYA3b"

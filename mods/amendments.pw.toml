@@ -1,0 +1,13 @@
+name = "Amendments"
+filename = "amendments-26.1.2-3.1.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6iTJugQR/versions/74lgaq7P/amendments-26.1.2-3.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "4d376d8ecf277d9c262a3139efc183cd9b60c91059bbf88d00bc30cd865ab6e596767e0ef343c6c280e435027218065083264050467477bc5ebb0b23b770a027"
+
+[update]
+[update.modrinth]
+mod-id = "6iTJugQR"
+version = "74lgaq7P"

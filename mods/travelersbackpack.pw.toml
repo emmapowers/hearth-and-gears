@@ -1,0 +1,13 @@
+name = "Traveler's Backpack"
+filename = "travelersbackpack-fabric-26.1.2-11.2.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rlloIFEV/versions/ffEtyna2/travelersbackpack-fabric-26.1.2-11.2.16.jar"
+hash-format = "sha512"
+hash = "49d5af5df0fade46d74b0fbc4c42a0a7826799d663c4e90a8326cd5c910b44d33b074a23003c80f86bf3e86536f6d6a7790d58b6aa3691d2dff14073c686d44e"
+
+[update]
+[update.modrinth]
+mod-id = "rlloIFEV"
+version = "ffEtyna2"

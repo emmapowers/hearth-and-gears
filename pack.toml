@@ -1,0 +1,13 @@
+name = "Hearth & Gears"
+author = "emmapowers"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ed17d85db8fd8812715e90991c5c09aafb1384d1c3979e2f7f8440b4c6259dc2"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.1.2"

@@ -1,0 +1,13 @@
+name = "Tectonic"
+filename = "tectonic-3.0.28-fabric-26.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lWDHr9jE/versions/5v9Cz8zS/tectonic-3.0.28-fabric-26.1.jar"
+hash-format = "sha512"
+hash = "778631c9397fb50d114949c41fc42403ff1a7440ac7f42a4d591b26a8dabba7ae29c162deb83c25e2416076e0b781ed74c90d6516ccd278ce56df1cba2186b9b"
+
+[update]
+[update.modrinth]
+mod-id = "lWDHr9jE"
+version = "5v9Cz8zS"

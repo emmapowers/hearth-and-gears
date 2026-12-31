@@ -1,0 +1,18 @@
+name = "Distant Horizons"
+filename = "DistantHorizons-3.5.0-26.1.2-fabric-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uCdwusMi/versions/GSy9D1lk/DistantHorizons-3.5.0-26.1.2-fabric-neoforge.jar"
+hash-format = "sha512"
+hash = "21617c977e1d0b43396915b57e6857fcfdeb7cd5f7630f0d7dfc92ccd3446b326b97e1965418448252485568076e91c5f2f1ef3cc3963c152fcc1c2272f8ebc9"
+
+[update]
+[update.modrinth]
+mod-id = "uCdwusMi"
+version = "GSy9D1lk"
+
+[option]
+optional = true
+default = false
+description = "Draws simplified terrain far past the normal view distance. Uses more disk space and CPU while it builds."
