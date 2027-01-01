@@ -34,3 +34,6 @@ some required libraries, so start both a client and a server before pushing.
 `instance/` becomes the zip that players import. A change there only reaches
 people who import it again. When the Minecraft or Fabric version changes in
 `pack.toml`, change `instance/mmc-pack.json` to match.
+
+It sets `-XX:+UseZGC` because Java's default garbage collector causes stutter with
+Distant Horizons.
