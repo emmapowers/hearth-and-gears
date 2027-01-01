@@ -17,7 +17,7 @@ A vanilla-plus modpack with light tech for Minecraft: Java Edition 26.1.2 (Fabri
 - Waystones: fast travel between places you've visited
 - Minimap and full world map with waypoints
 - Wearable backpacks, sleeping bags and hammocks
-- If you die, your items wait in a grave
+- If you die, your items wait in a grave (on our server, you simply keep them)
 
 **Build and farm**
 - Cooking with new crops, a cooking pot and proper meals
@@ -74,6 +74,7 @@ The server is allowlisted. Send your Minecraft Java username to the server owner
    | Sound Physics Remastered | On | Echoes in caves and muffles sound through walls. |
    | Distant Horizons | Off | Draws simplified terrain far past normal view distance; uses extra CPU and disk space while building. |
    | Faithful 32x | Off | Sharper 32x vanilla textures; blocks from mods keep their 16x look. |
+   | Faithful 64x | Off | Like Faithful 32x, but twice as detailed. Pick one of the two. |
 
 5. **Join the server.** In Minecraft, open **Multiplayer** -> **Add Server** and paste the server address the owner gave you.
 
@@ -82,7 +83,7 @@ The server is allowlisted. Send your Minecraft Java username to the server owner
 - **Recipes and uses:** The JEI item list sits on the right side of your inventory. Hover over any item and press **R** for its recipe, or **U** to see what it is used in.
 - **Carrying chests and animals:** Sneak and right-click with empty hands to pick up a full chest or an animal and move it.
 - **Veinmining:** Put the **Veinmine** enchantment on a pickaxe, then hold the veinmine key while mining an ore to break the whole vein. Check which key it uses in **Options -> Controls**.
-- **Distant Horizons:** Off unless you ticked it during setup. You can change optional mods later in Prism under **Edit -> Mods** (or **Resource Packs** for Faithful 32x).
+- **Distant Horizons:** Off unless you ticked it during setup. You can change optional mods later in Prism under **Edit -> Mods** (or **Resource Packs** for Faithful).
 
 ## If something goes wrong
 
@@ -171,6 +172,7 @@ The server is allowlisted. Send your Minecraft Java username to the server owner
 | [Motschen's Better Leaves](https://modrinth.com/resourcepack/better-leaves) | Resource pack that makes tree leaves look fuller and bushier. |
 | [Fresh Animations](https://modrinth.com/resourcepack/fresh-animations) | Resource pack that gives animals, villagers and monsters livelier animations. |
 | [Faithful 32x](https://modrinth.com/resourcepack/faithful-32x) (optional) | Resource pack with sharper 32x vanilla textures (modded blocks stay 16x). |
+| [Faithful 64x](https://modrinth.com/resourcepack/faithful-64x) (optional) | Resource pack with 64x vanilla textures (modded blocks stay 16x). |
 
 ### Performance
 

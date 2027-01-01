@@ -26,7 +26,7 @@ some required libraries, so start both a client and a server before pushing.
 
 - `config/friendsandfoes.json`: hostile creatures and their structures are off, and glares don't grief.
 - `config/easymagic-server.toml`: 10 bookshelves for top-level enchanting, and chiseled bookshelves count from any direction.
-- `config/DistantHorizons.toml`: the mod's own updater is off, because packwiz handles updates.
+- `config/DistantHorizons.toml`: the mod's own updater is off, because packwiz handles updates. Generic rendering (distant clouds and beacon beams) is off, because with it on, Distant Horizons 3.5.0 stops rendering on macOS ([upstream issue](https://gitlab.com/distant-horizons-team/distant-horizons/-/issues/1375)).
 - `config/defaultoptions/options.txt`: options for new installs. It names the resource pack files, so update it when a resource pack's filename changes.
 
 ## Prism instance

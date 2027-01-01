@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "9f1bc98d456c78ea59148b04551c6bb408adda4d48157c55ef27a67a51400418"
+hash = "9278d628afc3d60132bacc3ab2e06a64dd54e743b1909363dcf2931adaff0290"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "55c66bbc99dff9d5a1e5fc6393eabda04dd8adc90d0bdc33e8f6d73f06f9859b"
+hash = "f245f0393530efb6923fe173adc2ea361cffc08f1801a53de037a2e93f0bae69"
 
 [[files]]
 file = "config/easymagic-server.toml"
@@ -439,6 +439,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/faithful-32x.pw.toml"
 hash = "01dfbcf834aa1415f5a2d1ca1616d1ecac07ed24058799b747087b27aa7c00e1"
+metafile = true
+
+[[files]]
+file = "resourcepacks/faithful-64x.pw.toml"
+hash = "64c925c94c26154c519ec44df22ff30a8fcf4591df3fefcf4994dcabc42cbfdc"
 metafile = true
 
 [[files]]
